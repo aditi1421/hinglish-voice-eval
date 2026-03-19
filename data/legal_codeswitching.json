@@ -1,0 +1,502 @@
+[
+  {
+    "id": "legal_001",
+    "text": "Respondent ne Section 482 ke under quash petition file ki hai lekin High Court ne stay de diya",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Section 482", "quash petition", "High Court", "stay"],
+    "code_switch_points": [3, 7, 12, 16],
+    "difficulty": "medium",
+    "notes": "Common bail hearing dialogue pattern"
+  },
+  {
+    "id": "legal_002",
+    "text": "Accused ko judicial custody mein bheja jaaye next date 15 March fix ki jaaye",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["judicial custody", "next date"],
+    "code_switch_points": [2, 5, 8],
+    "difficulty": "easy",
+    "notes": "Routine remand hearing language"
+  },
+  {
+    "id": "legal_003",
+    "text": "Writ petition Article 226 ke under file hui hai against State of Maharashtra",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Writ petition", "Article 226", "State of Maharashtra"],
+    "code_switch_points": [0, 2, 5, 8],
+    "difficulty": "medium",
+    "notes": "Constitutional writ filing language"
+  },
+  {
+    "id": "legal_004",
+    "text": "Honourable Court ne interim stay grant kiya hai until further orders",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Honourable Court", "interim stay", "further orders"],
+    "code_switch_points": [0, 3, 6, 8],
+    "difficulty": "medium",
+    "notes": "Court order language"
+  },
+  {
+    "id": "legal_005",
+    "text": "FIR mein Section 302 aur 307 IPC ke charges hain",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["FIR", "Section 302", "307 IPC", "charges"],
+    "code_switch_points": [0, 2, 4, 6, 8],
+    "difficulty": "hard",
+    "notes": "Chargesheet reference with multiple IPC sections"
+  },
+  {
+    "id": "legal_006",
+    "text": "Appeal dismiss ho gayi ab Supreme Court mein Special Leave Petition file karenge",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Appeal", "Supreme Court", "Special Leave Petition"],
+    "code_switch_points": [0, 4, 5, 8],
+    "difficulty": "hard",
+    "notes": "SLP filing after appeal dismissal"
+  },
+  {
+    "id": "legal_007",
+    "text": "Property ka mutation ho chuka hai lekin possession abhi tak nahi mili",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["mutation", "possession"],
+    "code_switch_points": [2, 7],
+    "difficulty": "easy",
+    "notes": "Property dispute language"
+  },
+  {
+    "id": "legal_008",
+    "text": "Divorce petition mutual consent se file hui hai under Section 13B Hindu Marriage Act",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Divorce petition", "mutual consent", "Section 13B", "Hindu Marriage Act"],
+    "code_switch_points": [0, 2, 5, 8, 10],
+    "difficulty": "hard",
+    "notes": "Family law filing with specific section reference"
+  },
+  {
+    "id": "legal_009",
+    "text": "Consumer forum ne compensation award kiya hai Rs 5 lakh ka",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Consumer forum", "compensation", "award"],
+    "code_switch_points": [0, 3, 4],
+    "difficulty": "easy",
+    "notes": "Consumer forum order"
+  },
+  {
+    "id": "legal_010",
+    "text": "Bail application reject ho gayi hai grounds insufficient hain prosecution ke hisaab se",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Bail application", "grounds", "insufficient", "prosecution"],
+    "code_switch_points": [0, 4, 5, 7],
+    "difficulty": "medium",
+    "notes": "Bail rejection reasoning"
+  },
+  {
+    "id": "legal_011",
+    "text": "Complainant ne affidavit submit kiya hai supporting documents ke saath",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Complainant", "affidavit", "supporting documents"],
+    "code_switch_points": [0, 2, 5, 6],
+    "difficulty": "medium",
+    "notes": "Document filing language"
+  },
+  {
+    "id": "legal_012",
+    "text": "Advocate ne argued kiya ki evidence circumstantial hai aur conviction possible nahi hai",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Advocate", "evidence", "circumstantial", "conviction"],
+    "code_switch_points": [0, 2, 4, 5, 7, 8],
+    "difficulty": "hard",
+    "notes": "Defense argument pattern"
+  },
+  {
+    "id": "legal_013",
+    "text": "Witness ne court mein apna statement change kar diya cross examination ke dauraan",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Witness", "statement", "cross examination"],
+    "code_switch_points": [0, 2, 4, 5, 8, 9],
+    "difficulty": "medium",
+    "notes": "Hostile witness situation"
+  },
+  {
+    "id": "legal_014",
+    "text": "Mera case challan ho chuka hai next hearing mein kya hoga",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["case", "challan", "hearing"],
+    "code_switch_points": [1, 3, 6],
+    "difficulty": "easy",
+    "notes": "Client consultation question"
+  },
+  {
+    "id": "legal_015",
+    "text": "Anticipatory bail mil sakti hai kya FIR abhi register nahi hui",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Anticipatory bail", "FIR", "register"],
+    "code_switch_points": [0, 5, 7],
+    "difficulty": "medium",
+    "notes": "Pre-arrest bail consultation"
+  },
+  {
+    "id": "legal_016",
+    "text": "Agreement to sale sign ho chuka hai lekin seller registration se mana kar raha hai",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Agreement to sale", "registration", "seller"],
+    "code_switch_points": [0, 3, 6, 8],
+    "difficulty": "medium",
+    "notes": "Property sale dispute"
+  },
+  {
+    "id": "legal_017",
+    "text": "Cheque bounce hua hai Section 138 NI Act mein case kar sakte hain",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Cheque bounce", "Section 138", "NI Act"],
+    "code_switch_points": [0, 3, 4, 6, 8],
+    "difficulty": "hard",
+    "notes": "Negotiable Instruments Act reference"
+  },
+  {
+    "id": "legal_018",
+    "text": "Landlord eviction notice bhej raha hai tenant protection kya hai",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["eviction notice", "tenant protection", "Landlord"],
+    "code_switch_points": [0, 1, 4, 5],
+    "difficulty": "medium",
+    "notes": "Tenant rights consultation"
+  },
+  {
+    "id": "legal_019",
+    "text": "My Lord prosecution ka case purely circumstantial evidence pe based hai",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["prosecution", "circumstantial evidence"],
+    "code_switch_points": [2, 4, 5, 6, 8],
+    "difficulty": "medium",
+    "notes": "Courtroom argument"
+  },
+  {
+    "id": "legal_020",
+    "text": "Opposite counsel ne documents fabricate kiye hain forensic report mangwai jaaye",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["counsel", "documents", "fabricate", "forensic report"],
+    "code_switch_points": [1, 3, 4, 7, 8],
+    "difficulty": "hard",
+    "notes": "Allegation of evidence fabrication"
+  },
+  {
+    "id": "legal_021",
+    "text": "Surety bond submit kiya hai bail conditions comply ho rahe hain",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Surety bond", "bail conditions", "comply"],
+    "code_switch_points": [0, 3, 5, 6],
+    "difficulty": "medium",
+    "notes": "Bail compliance reporting"
+  },
+  {
+    "id": "legal_022",
+    "text": "Cross examination mein witness ne contradict kiya apna own statement",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Cross examination", "witness", "contradict", "statement"],
+    "code_switch_points": [0, 2, 4, 7, 8],
+    "difficulty": "hard",
+    "notes": "Witness impeachment"
+  },
+  {
+    "id": "legal_023",
+    "text": "Adjournment chahiye senior counsel available nahi hain aaj",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Adjournment", "senior counsel"],
+    "code_switch_points": [0, 2, 3],
+    "difficulty": "easy",
+    "notes": "Adjournment request"
+  },
+  {
+    "id": "legal_024",
+    "text": "Accused ne confession diya hai police custody mein lekin retract kar raha hai court mein",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["confession", "police custody", "retract"],
+    "code_switch_points": [2, 5, 6, 8, 11],
+    "difficulty": "hard",
+    "notes": "Retracted confession scenario"
+  },
+  {
+    "id": "legal_025",
+    "text": "Mediation settlement ho gayi hai dono parties agree hain terms pe",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Mediation", "settlement", "parties", "terms"],
+    "code_switch_points": [0, 1, 4, 5, 7],
+    "difficulty": "medium",
+    "notes": "ADR settlement"
+  },
+  {
+    "id": "legal_026",
+    "text": "Execution petition file karni padegi decree enforce karne ke liye",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Execution petition", "decree", "enforce"],
+    "code_switch_points": [0, 4, 5],
+    "difficulty": "medium",
+    "notes": "Post-judgment execution"
+  },
+  {
+    "id": "legal_027",
+    "text": "Injunction order lena padega property pe encroachment rok ne ke liye",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Injunction order", "encroachment"],
+    "code_switch_points": [0, 4, 5],
+    "difficulty": "medium",
+    "notes": "Injunction relief"
+  },
+  {
+    "id": "legal_028",
+    "text": "Prosecution ne charge sheet file ki hai 90 din ke andar",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Prosecution", "charge sheet"],
+    "code_switch_points": [0, 2, 3],
+    "difficulty": "easy",
+    "notes": "Charge sheet filing timeline"
+  },
+  {
+    "id": "legal_029",
+    "text": "Magistrate ne cognizance liya hai case ka trial shuru hoga ab",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Magistrate", "cognizance", "trial"],
+    "code_switch_points": [0, 2, 5, 6],
+    "difficulty": "medium",
+    "notes": "Cognizance and trial commencement"
+  },
+  {
+    "id": "legal_030",
+    "text": "Plea bargaining ka option hai lesser sentence milegi agar guilty plea dete hain",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Plea bargaining", "lesser sentence", "guilty plea"],
+    "code_switch_points": [0, 3, 5, 8, 9],
+    "difficulty": "hard",
+    "notes": "Plea bargain discussion"
+  },
+  {
+    "id": "legal_031",
+    "text": "Suo motu notice issue kiya hai High Court ne pollution matter mein",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Suo motu", "notice", "High Court", "pollution matter"],
+    "code_switch_points": [0, 2, 5, 6, 8],
+    "difficulty": "hard",
+    "notes": "PIL-style suo motu cognizance"
+  },
+  {
+    "id": "legal_032",
+    "text": "Vakalatnama sign karwa lo pehle tabhi court mein pairvi kar sakte hain",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Vakalatnama", "pairvi"],
+    "code_switch_points": [0, 5],
+    "difficulty": "easy",
+    "notes": "Power of attorney for court representation"
+  },
+  {
+    "id": "legal_033",
+    "text": "Review petition file kar sakte hain agar judgment mein apparent error hai",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Review petition", "judgment", "apparent error"],
+    "code_switch_points": [0, 5, 7, 8],
+    "difficulty": "medium",
+    "notes": "Review petition grounds"
+  },
+  {
+    "id": "legal_034",
+    "text": "Dowry harassment ka case hai Section 498A IPC aur Dowry Prohibition Act dono lage hain",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Dowry harassment", "Section 498A IPC", "Dowry Prohibition Act"],
+    "code_switch_points": [0, 4, 5, 8, 9],
+    "difficulty": "hard",
+    "notes": "Dowry case with multiple statutes"
+  },
+  {
+    "id": "legal_035",
+    "text": "Remand extend karna hai investigation complete nahi hui abhi tak",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Remand", "investigation"],
+    "code_switch_points": [0, 3, 4],
+    "difficulty": "easy",
+    "notes": "Remand extension request"
+  },
+  {
+    "id": "legal_036",
+    "text": "Cyber crime ka case register hua hai IT Act Section 66 ke under",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Cyber crime", "IT Act", "Section 66"],
+    "code_switch_points": [0, 3, 4, 7, 8],
+    "difficulty": "medium",
+    "notes": "Cybercrime FIR reference"
+  },
+  {
+    "id": "legal_037",
+    "text": "Contempt of court ka notice mila hai order comply nahi kiya isliye",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Contempt of court", "notice", "comply", "order"],
+    "code_switch_points": [0, 4, 6, 7],
+    "difficulty": "hard",
+    "notes": "Contempt proceedings"
+  },
+  {
+    "id": "legal_038",
+    "text": "Legal aid milegi kya mera client afford nahi kar sakta private lawyer",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Legal aid", "client", "private lawyer"],
+    "code_switch_points": [0, 4, 7, 9],
+    "difficulty": "easy",
+    "notes": "Legal aid inquiry"
+  },
+  {
+    "id": "legal_039",
+    "text": "Partition suit file karna hai ancestral property ka batwara hona chahiye equally",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Partition suit", "ancestral property", "batwara"],
+    "code_switch_points": [0, 4, 5, 8],
+    "difficulty": "medium",
+    "notes": "Hindu Succession Act partition"
+  },
+  {
+    "id": "legal_040",
+    "text": "Lok Adalat mein settlement ho sakti hai amount negotiate karo dono side se",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Lok Adalat", "settlement", "negotiate"],
+    "code_switch_points": [0, 3, 5, 6],
+    "difficulty": "medium",
+    "notes": "Lok Adalat settlement process"
+  },
+  {
+    "id": "legal_041",
+    "text": "POCSO Act ke under case register hua hai minor victim hai",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["POCSO Act", "minor", "victim"],
+    "code_switch_points": [0, 3, 5, 8, 9],
+    "difficulty": "hard",
+    "notes": "Child protection case"
+  },
+  {
+    "id": "legal_042",
+    "text": "Non bailable warrant issue ho chuka hai accused absconding hai",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Non bailable warrant", "accused", "absconding"],
+    "code_switch_points": [0, 3, 6, 7],
+    "difficulty": "medium",
+    "notes": "NBW and absconding accused"
+  },
+  {
+    "id": "legal_043",
+    "text": "Maintenance petition file ki hai wife ne under Section 125 CrPC",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Maintenance petition", "Section 125 CrPC"],
+    "code_switch_points": [0, 5, 7, 8],
+    "difficulty": "hard",
+    "notes": "Maintenance case filing"
+  },
+  {
+    "id": "legal_044",
+    "text": "Certified copy chahiye judgment ki appeal file karne ke liye deadline pass ho rahi hai",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Certified copy", "judgment", "appeal", "deadline"],
+    "code_switch_points": [0, 3, 5, 9, 10],
+    "difficulty": "medium",
+    "notes": "Urgency in obtaining court records"
+  },
+  {
+    "id": "legal_045",
+    "text": "Transfer petition daali hai Supreme Court mein case doosre state mein transfer karna hai",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Transfer petition", "Supreme Court", "transfer"],
+    "code_switch_points": [0, 3, 4, 7, 8],
+    "difficulty": "medium",
+    "notes": "Inter-state transfer petition"
+  },
+  {
+    "id": "legal_046",
+    "text": "Expert witness bulana padega forensic evidence present karne ke liye",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Expert witness", "forensic evidence"],
+    "code_switch_points": [0, 3, 4],
+    "difficulty": "medium",
+    "notes": "Expert testimony requirement"
+  },
+  {
+    "id": "legal_047",
+    "text": "Limitation period expire ho rahi hai jaldi suit file karna padega",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Limitation period", "suit"],
+    "code_switch_points": [0, 5, 6],
+    "difficulty": "easy",
+    "notes": "Limitation Act deadline pressure"
+  },
+  {
+    "id": "legal_048",
+    "text": "Power of attorney revoke kar do agent ne fraud kiya hai property dealings mein",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Power of attorney", "revoke", "fraud", "property dealings"],
+    "code_switch_points": [0, 3, 5, 7, 9],
+    "difficulty": "hard",
+    "notes": "PoA revocation due to fraud"
+  },
+  {
+    "id": "legal_049",
+    "text": "DRT mein recovery suit file karna hai bank loan default hua hai",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["DRT", "recovery suit", "bank loan", "default"],
+    "code_switch_points": [0, 2, 3, 6, 7, 8],
+    "difficulty": "hard",
+    "notes": "Debt Recovery Tribunal case"
+  },
+  {
+    "id": "legal_050",
+    "text": "Arbitration clause hai agreement mein civil court ka jurisdiction bar hai",
+    "domain": "legal",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Arbitration clause", "agreement", "jurisdiction", "bar"],
+    "code_switch_points": [0, 3, 5, 6, 8],
+    "difficulty": "hard",
+    "notes": "Arbitration agreement and jurisdiction"
+  }
+]

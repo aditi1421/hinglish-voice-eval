@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+.env
+.env.local
+results/audio/
+results/*.json
+*.wav
+*.mp3
+.DS_Store

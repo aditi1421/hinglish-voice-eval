@@ -1,0 +1,502 @@
+[
+  {
+    "id": "health_001",
+    "text": "Aapka blood pressure thoda high hai 140 over 90 aa raha hai salt intake reduce karo",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["blood pressure", "140 over 90", "salt intake"],
+    "code_switch_points": [1, 2, 5, 9, 11, 12],
+    "difficulty": "medium",
+    "notes": "Common BP consultation"
+  },
+  {
+    "id": "health_002",
+    "text": "MRI report mein koi abnormality nahi dikhi but physiotherapy continue karni chahiye",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["MRI", "abnormality", "physiotherapy"],
+    "code_switch_points": [0, 3, 4, 6, 7],
+    "difficulty": "medium",
+    "notes": "Post-imaging consultation"
+  },
+  {
+    "id": "health_003",
+    "text": "Left side mein weakness hai stroke ke baad yeh common hai recovery mein time lagta hai",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["weakness", "stroke", "recovery"],
+    "code_switch_points": [0, 3, 5, 9, 10],
+    "difficulty": "medium",
+    "notes": "Post-stroke consultation"
+  },
+  {
+    "id": "health_004",
+    "text": "Sugar level fasting mein 180 aa raha hai insulin dose adjust karna padega",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Sugar level", "fasting", "insulin", "dose"],
+    "code_switch_points": [0, 2, 6, 7, 8],
+    "difficulty": "medium",
+    "notes": "Diabetes management"
+  },
+  {
+    "id": "health_005",
+    "text": "CT scan normal hai lekin headache persist karta hai toh neurologist ko dikhao",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["CT scan", "headache", "persist", "neurologist"],
+    "code_switch_points": [0, 3, 5, 6, 9],
+    "difficulty": "hard",
+    "notes": "Referral to specialist"
+  },
+  {
+    "id": "health_006",
+    "text": "Discharge ke baad daily exercise karna zaroori hai walking se start karo",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Discharge", "exercise", "walking"],
+    "code_switch_points": [0, 3, 4, 9],
+    "difficulty": "easy",
+    "notes": "Post-discharge instructions"
+  },
+  {
+    "id": "health_007",
+    "text": "OPD mein follow up next week reports lekar aana",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["OPD", "follow up", "reports"],
+    "code_switch_points": [0, 2, 3, 5, 6],
+    "difficulty": "easy",
+    "notes": "OPD follow-up scheduling"
+  },
+  {
+    "id": "health_008",
+    "text": "Hemoglobin 8 hai iron supplements leni padegi aur diet improve karo",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Hemoglobin", "iron supplements", "diet"],
+    "code_switch_points": [0, 3, 4, 8, 9],
+    "difficulty": "medium",
+    "notes": "Anemia management"
+  },
+  {
+    "id": "health_009",
+    "text": "Patient ko bed rest pe rakhna hai movement sirf physiotherapist ke supervision mein",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["bed rest", "movement", "physiotherapist", "supervision"],
+    "code_switch_points": [2, 3, 6, 8, 10],
+    "difficulty": "medium",
+    "notes": "Caregiver instructions for restricted mobility"
+  },
+  {
+    "id": "health_010",
+    "text": "Medicine subah khali pet deni hai breakfast ke 30 minutes pehle",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Medicine", "breakfast", "minutes"],
+    "code_switch_points": [0, 5, 7],
+    "difficulty": "easy",
+    "notes": "Medication timing instructions"
+  },
+  {
+    "id": "health_011",
+    "text": "Agar breathing difficulty ho toh immediately emergency mein lekar aao",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["breathing difficulty", "emergency"],
+    "code_switch_points": [1, 2, 4, 5],
+    "difficulty": "medium",
+    "notes": "Emergency warning instructions"
+  },
+  {
+    "id": "health_012",
+    "text": "Wound dressing roz change karna hai infection ka risk hai",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Wound dressing", "infection", "risk"],
+    "code_switch_points": [0, 4, 5, 7],
+    "difficulty": "medium",
+    "notes": "Post-surgical wound care"
+  },
+  {
+    "id": "health_013",
+    "text": "Walking frame use karo support ke liye akele mat chalne dena",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Walking frame", "support"],
+    "code_switch_points": [0, 2, 4],
+    "difficulty": "easy",
+    "notes": "Mobility aid instructions"
+  },
+  {
+    "id": "health_014",
+    "text": "Mujhe 2 saal se diabetes hai metformin le raha hoon 500mg din mein do baar",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["diabetes", "metformin", "500mg"],
+    "code_switch_points": [4, 5, 8],
+    "difficulty": "medium",
+    "notes": "Patient medication history"
+  },
+  {
+    "id": "health_015",
+    "text": "Pehle heart attack aaya tha 2022 mein angioplasty hui thi ab stent lagaa hua hai",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["heart attack", "angioplasty", "stent"],
+    "code_switch_points": [1, 2, 6, 10],
+    "difficulty": "hard",
+    "notes": "Cardiac history narration"
+  },
+  {
+    "id": "health_016",
+    "text": "Left side mein numbness aati hai kabhi kabhi haath mein grip kamzor ho gayi hai",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["numbness", "grip"],
+    "code_switch_points": [0, 3],
+    "difficulty": "easy",
+    "notes": "Neurological symptom description"
+  },
+  {
+    "id": "health_017",
+    "text": "Thyroid ki problem hai levothyroxine 50 mcg roz subah leti hoon",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Thyroid", "levothyroxine", "50 mcg"],
+    "code_switch_points": [0, 3, 4, 5],
+    "difficulty": "hard",
+    "notes": "Thyroid medication history"
+  },
+  {
+    "id": "health_018",
+    "text": "Knee replacement surgery hui thi ab physiotherapy chal rahi hai 3 mahine se",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Knee replacement", "surgery", "physiotherapy"],
+    "code_switch_points": [0, 2, 5],
+    "difficulty": "medium",
+    "notes": "Post-operative rehab history"
+  },
+  {
+    "id": "health_019",
+    "text": "ECG mein irregular heartbeat dikhi hai cardiology consultation zaruri hai",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["ECG", "irregular heartbeat", "cardiology", "consultation"],
+    "code_switch_points": [0, 2, 3, 5, 6],
+    "difficulty": "hard",
+    "notes": "Cardiac arrhythmia referral"
+  },
+  {
+    "id": "health_020",
+    "text": "Platelets count bahut low hai 50000 aa raha hai dengue test karwao",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Platelets count", "dengue", "test"],
+    "code_switch_points": [0, 7, 8],
+    "difficulty": "medium",
+    "notes": "Low platelet emergency"
+  },
+  {
+    "id": "health_021",
+    "text": "Creatinine level 3.5 hai kidney function deteriorate ho rahi hai dialysis ki zaroorat pad sakti hai",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Creatinine", "kidney function", "deteriorate", "dialysis"],
+    "code_switch_points": [0, 3, 4, 5, 6, 9, 10],
+    "difficulty": "hard",
+    "notes": "Renal failure progression"
+  },
+  {
+    "id": "health_022",
+    "text": "Biopsy report positive aaya hai stage 2 cancer hai chemotherapy start karni padegi",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Biopsy", "stage 2", "cancer", "chemotherapy"],
+    "code_switch_points": [0, 2, 4, 5, 7, 8],
+    "difficulty": "hard",
+    "notes": "Cancer diagnosis delivery"
+  },
+  {
+    "id": "health_023",
+    "text": "Oxygen saturation 92 percent hai nasal cannula laga do 2 litre per minute",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Oxygen saturation", "nasal cannula", "litre per minute"],
+    "code_switch_points": [0, 3, 5, 6, 9, 10],
+    "difficulty": "hard",
+    "notes": "Acute care oxygen management"
+  },
+  {
+    "id": "health_024",
+    "text": "Ultrasound mein gallstone dikha hai surgery ki zaroorat hai laparoscopic cholecystectomy hogi",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Ultrasound", "gallstone", "surgery", "laparoscopic cholecystectomy"],
+    "code_switch_points": [0, 2, 5, 7, 8],
+    "difficulty": "hard",
+    "notes": "Surgical recommendation"
+  },
+  {
+    "id": "health_025",
+    "text": "Antibiotic course complete karna hai beech mein mat chhodna resistance develop ho jayega",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Antibiotic", "course", "resistance"],
+    "code_switch_points": [0, 1, 8, 9],
+    "difficulty": "medium",
+    "notes": "Antibiotic compliance instruction"
+  },
+  {
+    "id": "health_026",
+    "text": "Spinal cord mein compression hai nerve damage ka risk hai immediate surgery chahiye",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Spinal cord", "compression", "nerve damage", "surgery"],
+    "code_switch_points": [0, 2, 4, 5, 8, 10],
+    "difficulty": "hard",
+    "notes": "Emergency spine surgery"
+  },
+  {
+    "id": "health_027",
+    "text": "Pregnancy mein gestational diabetes detect hui hai diet control karo insulin abhi nahi chahiye",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Pregnancy", "gestational diabetes", "diet control", "insulin"],
+    "code_switch_points": [0, 2, 3, 5, 6, 8, 9],
+    "difficulty": "hard",
+    "notes": "Gestational diabetes management"
+  },
+  {
+    "id": "health_028",
+    "text": "Liver function test abnormal hai SGPT 120 aur SGOT 95 hai hepatitis ka test karwao",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Liver function test", "SGPT", "SGOT", "hepatitis"],
+    "code_switch_points": [0, 2, 4, 5, 8, 10],
+    "difficulty": "hard",
+    "notes": "Elevated liver enzymes workup"
+  },
+  {
+    "id": "health_029",
+    "text": "Asthma ka inhaler roz use karo ek puff subah ek puff raat ko steroid inhaler hai yeh",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Asthma", "inhaler", "puff", "steroid inhaler"],
+    "code_switch_points": [0, 2, 5, 7, 12, 13],
+    "difficulty": "medium",
+    "notes": "Asthma medication instructions"
+  },
+  {
+    "id": "health_030",
+    "text": "Vitamin D deficiency hai 8 ng/mL aa raha hai weekly supplement lo 60000 IU wali",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Vitamin D", "deficiency", "supplement", "60000 IU"],
+    "code_switch_points": [0, 2, 6, 8, 9, 10],
+    "difficulty": "hard",
+    "notes": "Vitamin D supplementation"
+  },
+  {
+    "id": "health_031",
+    "text": "Urine culture mein E coli grow hua hai UTI confirm hai antibiotic shuru karo",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Urine culture", "E coli", "UTI", "antibiotic"],
+    "code_switch_points": [0, 3, 4, 6, 7, 9],
+    "difficulty": "hard",
+    "notes": "UTI diagnosis and treatment"
+  },
+  {
+    "id": "health_032",
+    "text": "Cataract surgery honi chahiye dono aankhon ki vision bahut blur ho gayi hai",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Cataract", "surgery", "vision"],
+    "code_switch_points": [0, 1, 5, 7],
+    "difficulty": "medium",
+    "notes": "Ophthalmology referral"
+  },
+  {
+    "id": "health_033",
+    "text": "Dengue mein platelet transfusion ki zaroorat nahi hai jab tak bleeding na ho",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Dengue", "platelet transfusion", "bleeding"],
+    "code_switch_points": [0, 2, 3, 8, 9],
+    "difficulty": "hard",
+    "notes": "Dengue platelet management"
+  },
+  {
+    "id": "health_034",
+    "text": "ICU mein ventilator pe hai condition critical hai family se baat karo",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["ICU", "ventilator", "critical", "family"],
+    "code_switch_points": [0, 2, 4, 5, 7],
+    "difficulty": "hard",
+    "notes": "ICU status communication"
+  },
+  {
+    "id": "health_035",
+    "text": "Blood sugar PP 250 aa raha hai meal ke baad bahut zyada spike ho raha hai",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Blood sugar", "PP", "spike", "meal"],
+    "code_switch_points": [0, 2, 6, 9, 10],
+    "difficulty": "medium",
+    "notes": "Post-prandial glucose monitoring"
+  },
+  {
+    "id": "health_036",
+    "text": "Physiotherapy mein range of motion improve ho rahi hai exercises ghar pe bhi karo",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Physiotherapy", "range of motion", "exercises"],
+    "code_switch_points": [0, 2, 3, 4, 6, 7],
+    "difficulty": "medium",
+    "notes": "Rehab progress update"
+  },
+  {
+    "id": "health_037",
+    "text": "Cholesterol high hai LDL 180 hai statin shuru karo aur oily food avoid karo",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Cholesterol", "LDL", "statin", "oily food"],
+    "code_switch_points": [0, 3, 5, 6, 9, 10],
+    "difficulty": "medium",
+    "notes": "Lipid management"
+  },
+  {
+    "id": "health_038",
+    "text": "X-ray mein fracture nahi dikha lekin hairline crack ho sakti hai MRI karwao confirm ke liye",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["X-ray", "fracture", "hairline crack", "MRI"],
+    "code_switch_points": [0, 2, 6, 7, 10, 11],
+    "difficulty": "hard",
+    "notes": "Occult fracture workup"
+  },
+  {
+    "id": "health_039",
+    "text": "Nebulizer use karo din mein 3 baar wheezing kam hogi bronchitis hai yeh",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Nebulizer", "wheezing", "bronchitis"],
+    "code_switch_points": [0, 6, 8, 9],
+    "difficulty": "medium",
+    "notes": "Bronchitis treatment"
+  },
+  {
+    "id": "health_040",
+    "text": "Delivery normal ho sakti hai complications nahi hain baby ka weight bhi theek hai",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Delivery", "complications", "baby", "weight"],
+    "code_switch_points": [0, 1, 4, 6, 8],
+    "difficulty": "easy",
+    "notes": "Prenatal assessment"
+  },
+  {
+    "id": "health_041",
+    "text": "Serum calcium low hai 7.5 hai IV calcium gluconate do stat",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Serum calcium", "IV calcium gluconate", "stat"],
+    "code_switch_points": [0, 4, 6, 7, 9],
+    "difficulty": "hard",
+    "notes": "Emergency calcium replacement"
+  },
+  {
+    "id": "health_042",
+    "text": "Hernia ka operation karna padega agar pain badhta hai toh emergency mein aana",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Hernia", "operation", "pain", "emergency"],
+    "code_switch_points": [0, 2, 5, 8],
+    "difficulty": "medium",
+    "notes": "Hernia surgical planning"
+  },
+  {
+    "id": "health_043",
+    "text": "Tuberculosis ka treatment 6 months ka hai DOTS regimen follow karo bilkul miss mat karo",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Tuberculosis", "treatment", "DOTS regimen"],
+    "code_switch_points": [0, 2, 5, 7, 8],
+    "difficulty": "hard",
+    "notes": "TB DOTS compliance"
+  },
+  {
+    "id": "health_044",
+    "text": "Anxiety ki problem hai panic attacks aate hain SSRI medication shuru karte hain",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Anxiety", "panic attacks", "SSRI", "medication"],
+    "code_switch_points": [0, 3, 4, 6, 7],
+    "difficulty": "hard",
+    "notes": "Psychiatric medication initiation"
+  },
+  {
+    "id": "health_045",
+    "text": "Jaundice ke liye liver panel karwao bilirubin check karo direct aur indirect dono",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Jaundice", "liver panel", "bilirubin", "direct", "indirect"],
+    "code_switch_points": [0, 3, 4, 5, 8, 10],
+    "difficulty": "hard",
+    "notes": "Jaundice workup"
+  },
+  {
+    "id": "health_046",
+    "text": "Blood group O positive hai cross match ho gaya hai transfusion start karo",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Blood group", "O positive", "cross match", "transfusion"],
+    "code_switch_points": [0, 2, 4, 5, 8, 9],
+    "difficulty": "hard",
+    "notes": "Blood transfusion preparation"
+  },
+  {
+    "id": "health_047",
+    "text": "Sinus infection hai nasal spray use karo aur steam inhalation roz karo",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Sinus infection", "nasal spray", "steam inhalation"],
+    "code_switch_points": [0, 3, 4, 7, 8],
+    "difficulty": "easy",
+    "notes": "Sinusitis home care"
+  },
+  {
+    "id": "health_048",
+    "text": "Epilepsy ke liye sodium valproate 500mg roz leni hai dose miss mat karo seizure aa sakta hai",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Epilepsy", "sodium valproate", "500mg", "dose", "seizure"],
+    "code_switch_points": [0, 3, 4, 5, 8, 10, 11],
+    "difficulty": "hard",
+    "notes": "Anti-epileptic medication compliance"
+  },
+  {
+    "id": "health_049",
+    "text": "Post operative care mein sutures 10 din baad remove honge dressing dry rakhna",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Post operative care", "sutures", "remove", "dressing"],
+    "code_switch_points": [0, 2, 4, 7, 8, 10],
+    "difficulty": "medium",
+    "notes": "Post-surgical wound care"
+  },
+  {
+    "id": "health_050",
+    "text": "Uric acid 9 hai gout ka attack aa sakta hai purine rich food avoid karo",
+    "domain": "healthcare",
+    "languages": ["hi", "en"],
+    "domain_terms": ["Uric acid", "gout", "attack", "purine rich food"],
+    "code_switch_points": [0, 3, 5, 9, 10],
+    "difficulty": "medium",
+    "notes": "Gout dietary counseling"
+  }
+]
