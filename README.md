@@ -18,24 +18,35 @@ No public benchmark tests for this. This framework fills that gap.
 
 ## Key Findings
 
-We tested **130 Hinglish test cases** across legal, healthcare, and general professional domains. Same Cartesia TTS audio (Arushi Hinglish voice) was fed to two STT engines — Cartesia's ink-whisper and Deepgram Nova-3.
+We tested **130 Hinglish test cases** across legal, healthcare, and general professional domains. Same Cartesia TTS audio (Arushi Hinglish voice) was fed to three STT engines — Cartesia's ink-whisper, Deepgram Nova-3, and OpenAI Whisper large-v3-turbo (open source, run locally).
 
-### STT Comparison: Cartesia ink-whisper vs Deepgram Nova-3
+### STT Comparison: 3-Way Benchmark
 
-| Domain | Ink-Whisper WER | Deepgram WER | Ink-Whisper Term Survival | Deepgram Term Survival |
-|--------|----------------|-------------|--------------------------|----------------------|
-| General | 69.1% | **54.4%** | 74.6% | **86.4%** |
-| Legal | 67.9% | **61.7%** | **72.5%** | 68.0% |
-| Healthcare | 79.0% | **67.8%** | 65.5% | **72.4%** |
-| **Overall** | **72.5%** | **62.4%** | **70.3%** | **74.6%** |
+**Word Error Rate (lower = better):**
 
-**Both STT engines fail at professional Hinglish. The best result is still 54% WER — meaning nearly half the words are wrong.**
+| Domain | Ink-Whisper | Deepgram Nova-3 | Whisper Turbo |
+|--------|-----------|----------------|--------------|
+| General | 69.1% | **54.4%** | 85.2% |
+| Legal | **67.9%** | 61.7% | 77.6% |
+| Healthcare | 79.0% | **67.8%** | 89.7% |
+| **Overall** | 72.5% | **62.4%** | 84.0% |
+
+**Domain Term Survival Rate (higher = better):**
+
+| Domain | Ink-Whisper | Deepgram Nova-3 | Whisper Turbo |
+|--------|-----------|----------------|--------------|
+| General | 74.6% | **86.4%** | 39.0% |
+| Legal | **72.5%** | 68.0% | 58.8% |
+| Healthcare | 65.5% | **72.4%** | 41.4% |
+| **Overall** | 70.3% | **74.6%** | 46.7% |
+
+**All three STT engines fail at professional Hinglish. The best result (Deepgram, 62.4% WER) still means nearly two-thirds of words are wrong. OpenAI Whisper — the most widely used open-source STT — loses over half of all domain terms.**
 
 ### How Each STT Breaks
 
-The two engines fail in fundamentally different ways:
+Each engine fails in a fundamentally different way:
 
-**Ink-Whisper** — "translate everything to English"
+**Ink-Whisper** (Cartesia) — "translate everything to English"
 - Converts Hindi to English: "Aapka" → "your", "hai" → "is", "karo" → "do"
 - Preserves English domain terms well (levothyroxine, quash petition survive)
 - Aggressively deletes Hindi function words (106 deletions in general, 183 in healthcare)
@@ -46,6 +57,12 @@ The two engines fail in fundamentally different ways:
 - Keeps almost every word (only 8 deletions in general)
 - But converts numbers to Hindi words: "482" → "चार सौ बयासी", "140" → "एक सौ चालीस"
 - Result: more complete, but Section 482 becomes Section चार सौ बयासी — useless for a legal agent
+
+**OpenAI Whisper Turbo** (open source) — "hallucinate and guess"
+- Worst overall performance (84% WER), loses over half of domain terms
+- `base` model literally hallucinated: produced "Skin ! Skin ! Skin !" for a healthcare sentence
+- `turbo` is better but still mangles most Hindi and many domain terms
+- Result: unreliable for any production use case
 
 ### Dangerous Failures
 

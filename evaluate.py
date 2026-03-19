@@ -36,8 +36,13 @@ def _get_provider(name: str):
     elif name == "deepgram":
         from src.providers.deepgram_provider import DeepgramProvider
         return DeepgramProvider()
+    elif name.startswith("whisper"):
+        from src.providers.whisper_provider import WhisperProvider
+        # Support whisper-base, whisper-large-v3, etc.
+        model_size = name.split("-", 1)[1] if "-" in name else "large-v3"
+        return WhisperProvider(model_size=model_size)
     else:
-        raise typer.BadParameter(f"Unknown provider: {name}. Choose 'mock', 'cartesia', or 'deepgram'.")
+        raise typer.BadParameter(f"Unknown provider: {name}. Choose 'mock', 'cartesia', 'deepgram', or 'whisper-large-v3'.")
 
 
 @app.command()

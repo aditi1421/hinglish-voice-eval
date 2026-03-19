@@ -1,18 +1,18 @@
 # Vāk-Parīkṣā — Evaluation Report
 
-**Provider:** deepgram  
+**Provider:** whisper-turbo  
 **Dataset:** all  
 **Total test cases:** 130
 
 ## Executive Summary
 
-- Overall mean WER: **62.4%**
-- General Hinglish baseline WER: **54.4%**
-- Legal Hinglish WER: **61.7%**
-  - Delta from general baseline: **+7.3%**
-- Healthcare Hinglish WER: **67.8%**
-  - Delta from general baseline: **+13.4%**
-- Domain term survival rate: **74.6%**
+- Overall mean WER: **84.0%**
+- General Hinglish baseline WER: **85.2%**
+- Legal Hinglish WER: **77.6%**
+  - Delta from general baseline: **-7.6%**
+- Healthcare Hinglish WER: **89.7%**
+  - Delta from general baseline: **+4.6%**
+- Domain term survival rate: **46.7%**
 
 ## Results by Domain
 
@@ -21,36 +21,36 @@
 | Metric | Value |
 |--------|-------|
 | Test cases | 30 |
-| Mean WER | 54.4% |
-| Mean domain term WER | 13.8% |
-| Domain term survival rate | 86.4% |
+| Mean WER | 85.2% |
+| Mean domain term WER | 63.5% |
+| Domain term survival rate | 39.0% |
 | Terms tested | 118 |
-| Terms survived | 102 |
-| Terms missed | 16 |
+| Terms survived | 46 |
+| Terms missed | 72 |
 
 ### Legal
 
 | Metric | Value |
 |--------|-------|
 | Test cases | 50 |
-| Mean WER | 61.7% |
-| Mean domain term WER | 33.2% |
-| Domain term survival rate | 68.0% |
+| Mean WER | 77.6% |
+| Mean domain term WER | 44.5% |
+| Domain term survival rate | 58.8% |
 | Terms tested | 153 |
-| Terms survived | 104 |
-| Terms missed | 49 |
+| Terms survived | 90 |
+| Terms missed | 63 |
 
 ### Healthcare
 
 | Metric | Value |
 |--------|-------|
 | Test cases | 50 |
-| Mean WER | 67.8% |
-| Mean domain term WER | 27.4% |
-| Domain term survival rate | 72.4% |
+| Mean WER | 89.7% |
+| Mean domain term WER | 58.4% |
+| Domain term survival rate | 41.4% |
 | Terms tested | 174 |
-| Terms survived | 126 |
-| Terms missed | 48 |
+| Terms survived | 72 |
+| Terms missed | 102 |
 
 ## Domain Term Analysis
 
@@ -58,46 +58,46 @@
 
 | Term | Failure Count |
 |------|---------------|
-| Section 482 | 1 |
 | Writ petition | 1 |
 | Article 226 | 1 |
 | State of Maharashtra | 1 |
 | Honourable Court | 1 |
-| interim stay | 1 |
 | FIR | 1 |
 | Section 302 | 1 |
 | 307 IPC | 1 |
-| Appeal | 1 |
+| Section 13B | 1 |
+| Consumer forum | 1 |
+| compensation | 1 |
 
 ### Most Frequently Failed Healthcare Terms
 
 | Term | Failure Count |
 |------|---------------|
+| insulin | 2 |
+| dose | 2 |
 | 500mg | 2 |
 | 140 over 90 | 1 |
+| weakness | 1 |
+| stroke | 1 |
+| recovery | 1 |
 | Sugar level | 1 |
-| Wound dressing | 1 |
-| Walking frame | 1 |
-| angioplasty | 1 |
-| levothyroxine | 1 |
-| 50 mcg | 1 |
-| Knee replacement | 1 |
-| Platelets count | 1 |
+| fasting | 1 |
+| Discharge | 1 |
 
 ## Error Type Distribution
 
 | Domain | Substitutions | Deletions | Insertions |
 |--------|---------------|-----------|------------|
-| General | 185 | 8 | 3 |
-| Legal | 335 | 17 | 17 |
-| Healthcare | 405 | 22 | 29 |
-| Overall | 925 | 47 | 49 |
+| General | 259 | 30 | 17 |
+| Legal | 365 | 64 | 34 |
+| Healthcare | 498 | 45 | 56 |
+| Overall | 1122 | 139 | 107 |
 
 ## Code-Switch Point Analysis
 
-- **Low Switch Density**: 19 cases, mean WER: 75.4%
-- **Medium Switch Density**: 96 cases, mean WER: 61.7%
-- **High Switch Density**: 15 cases, mean WER: 50.0%
+- **Low Switch Density**: 19 cases, mean WER: 87.5%
+- **Medium Switch Density**: 96 cases, mean WER: 84.8%
+- **High Switch Density**: 15 cases, mean WER: 74.6%
 
 ## Recommendations
 
